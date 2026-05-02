@@ -14,7 +14,7 @@
 
 - [ ] Home page display last 5 `Recent Additions` on the page
 - [ ] Home page needs to have intro blurb telling users how to use the site
-- [ ] My activity remove entity column
+- [x] My activity remove entity column
 
 ### Admin Page
 
