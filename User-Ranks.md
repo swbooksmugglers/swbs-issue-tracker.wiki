@@ -12,8 +12,8 @@ Users can choose an affiliation in their profile, default would be set as `Jedi`
 1. Sith Empire
     1. Acolyte
     1. Apprentice
+    1. Warrior
     1. Darth
-    1. Emperor
 1. Rebel Alliance
     1. Trooper
     1. Captain
