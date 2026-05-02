@@ -12,7 +12,7 @@
 ### Home Page
 
 - [x] Home page display last 5 `Recent Additions` on the page
-- [ ] Home page needs to have intro blurb telling users how to use the site
+- [x] Home page needs to have intro blurb telling users how to use the site
 - [x] My activity remove entity column
 
 ### Admin Page
