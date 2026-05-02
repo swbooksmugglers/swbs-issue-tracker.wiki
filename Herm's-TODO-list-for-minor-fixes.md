@@ -17,7 +17,7 @@
 
 ### Admin Page
 
-- [ ] Manage entity workflows: if search doesn’t find anything display the add dialog, no need to display the add button
+- [x] Manage entity workflows: if search doesn’t find anything display the add dialog, no need to display the add button
 
 ### Collection Page
 
