@@ -1,5 +1,11 @@
 Should we consider adding the following attributes to a book?
 
+
+
+
+
+***
+
 The following have been completed.
 
 * [x] series
