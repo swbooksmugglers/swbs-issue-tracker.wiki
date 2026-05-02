@@ -21,4 +21,4 @@
 
 ### Collection Page
 
-- [ ] update the title copy in the edit collected item dialog to read "Edit My Book"
+- [x] update the title copy in the edit collected item dialog to read "Edit My Book", also updated the tooltip text
