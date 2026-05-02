@@ -1,7 +1,25 @@
-- [ ] update the title copy in the edit collected item dialog to read "Edit My Book"
-- [ ] datatable row: action icon column should not wrap
-- [ ] My activity remove entity column
-- [ ] Manage workflows if search doesn’t find anything display the add dialog, remove add button
+## Minor tweaks
+
+### General UI
+
 - [ ] UI date formats?
-- [ ] Home page needs to have intro blurb telling users how to use the site
+- [ ] datatable row: action icon column should not wrap
+
+### Server Side
+
 - [ ] Check if collection is auto-created for users on account activation
+
+
+### Home Page
+
+- [ ] Home page display last 5 `Recent Additions` on the page
+- [ ] Home page needs to have intro blurb telling users how to use the site
+- [ ] My activity remove entity column
+
+### Admin Page
+
+- [ ] Manage entity workflows: if search doesn’t find anything display the add dialog, no need to display the add button
+
+### Collection Page
+
+- [ ] update the title copy in the edit collected item dialog to read "Edit My Book"
