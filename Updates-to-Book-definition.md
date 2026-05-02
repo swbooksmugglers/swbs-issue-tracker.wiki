@@ -1,12 +1,12 @@
 Should we consider adding the following attributes to a book?
 
-
+## Proposed
 
 
 
 ***
 
-The following have been completed.
+## Completed
 
 * [x] series
 * [x] sub series
