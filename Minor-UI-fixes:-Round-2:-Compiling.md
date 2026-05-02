@@ -2,7 +2,7 @@
 
 ## Home Page
 
-- [ ] Recent Additions: Multi-author books crowd the cell, use the `+ X more...` pattern
+- [x] Recent Additions: Multi-author books crowd the cell, use the `+ X more...` pattern
 
 ## Global Search Results
 
