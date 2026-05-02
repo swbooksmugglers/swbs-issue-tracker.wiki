@@ -2,28 +2,33 @@
 
 ## Affiliations
 
-Users can choose an affiliation in their profile.
+Users can choose an affiliation in their profile, default would be set as `Jedi`.
 
 1. Jedi
-  1. Youngling
-  1. Padawan
-  1. Knight
-  1. Master
+    1. Youngling
+    1. Padawan
+    1. Knight
+    1. Master
 1. Sith Empire
-  1. Acolyte
-  1. Apprentice
-  1. Darth
-  1. Emperor
+    1. Acolyte
+    1. Apprentice
+    1. Darth
+    1. Emperor
 1. Rebel Alliance
-  1. Trooper
-  1. Captain
-  1. Major
-  1. General
+    1. Trooper
+    1. Captain
+    1. Major
+    1. General
 1. Galactic Empire
-  1. Cadet
-  1. Commander
-  1. Admiral
-  1. Grand Moff
+    1. Cadet
+    1. Commander
+    1. Admiral
+    1. Grand Moff
+
+## Rank Display
+
+Currently in the UI, we are displaying `Hello there, <username>`, the `Hello there,` would be replaced by the user's rank.
+
 
 ## Rank Progression 
 
