@@ -1,0 +1,35 @@
+# User Titles
+
+## Affiliations
+
+Users can choose an affiliation in their profile.
+
+1. Jedi
+  1. Youngling
+  1. Padawan
+  1. Knight
+  1. Master
+1. Sith Empire
+  1. Acolyte
+  1. Apprentice
+  1. Darth
+  1. Emperor
+1. Rebel Alliance
+  1. Trooper
+  1. Captain
+  1. Major
+  1. General
+1. Galactic Empire
+  1. Cadet
+  1. Commander
+  1. Admiral
+  1. Grand Moff
+
+## Rank Progression 
+
+Users progress through the ranks using the number of items in their collection.
+
+- 0 to 24
+- 25 to 49
+- 50 to 74
+- 75+
