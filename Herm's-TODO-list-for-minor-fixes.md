@@ -2,7 +2,7 @@
 
 ### General UI
 
-- [ ] UI date formats?
+- [x] standardized UI date formats
 - [x] datatable row: action icon column should not wrap
 
 ### Server Side
