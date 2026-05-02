@@ -1,0 +1,7 @@
+- [ ] update the title copy in the edit collected item dialog to read "Edit My Book"
+- [ ] datatable row: action icon column should not wrap
+- [ ] My activity remove entity column
+- [ ] Manage workflows if search doesn’t find anything display the add dialog, remove add button
+- [ ] UI date formats?
+- [ ] Home page needs to have intro blurb telling users how to use the site
+- [ ] Check if collection is auto-created for users on account activation
