@@ -1,5 +1,7 @@
 ## Minor tweaks
 
+Fixes below are completed in (ui‐nits‐1) branch.
+
 ### General UI
 
 - [x] standardized UI date formats
