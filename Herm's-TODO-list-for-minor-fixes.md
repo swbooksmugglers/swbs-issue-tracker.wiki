@@ -7,8 +7,7 @@
 
 ### Server Side
 
-- [ ] Check if collection is auto-created for users on account activation
-
+- [x] Check if collection is auto-created for users on account activation -> A collection is created lazily, the first time an authenticated user hits one of the collection flows that needs it.
 
 ### Home Page
 
