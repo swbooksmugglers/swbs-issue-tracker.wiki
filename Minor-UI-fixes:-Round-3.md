@@ -1,5 +1,10 @@
 # Minor Tweaks
 
+## Header
+
+- [ ] Embed Star Jedi font for the Logo
+    - Ensure set colors compatible in `Light` and `Dark` modes
+
 ## Profile Page
 
 - [ ] User should be allowed to `update` their First Name and Last Name
