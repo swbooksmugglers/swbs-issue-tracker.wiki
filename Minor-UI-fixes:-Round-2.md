@@ -7,7 +7,22 @@
 - [ ] Delete User modal should have buttons arranged [Delete][Cancel]
 - [ ] Audit Log Datatable Filter input should use client side filter (like Search Results Filter input)
 - [ ] Book form modal use `sideprops` for each option
-- [ ] Manage Series, remove the sort order index
+- [ ] Manage Authors, Manage Books, Manage Publishers, Manage Roles
+   - Use static `sideprops`
+- [ ] Manage Exclusives
+   - Use static `sideprops` = Search by exclusive (Enter at least 3 characters)
+- [ ] Manage Eras
+   - Use static `sideprops` = Search by era (Enter at least 3 characters)
+- [ ] Manage Series
+   - Remove the sort order index
+   - Use static `sideprops` = Search by series (Enter at least 3 characters)
+- [ ] Manage Sub-series
+   - Use static `sideprops` = Search by sub-series (Enter at least 3 characters)
+   - Search success: results table should only show sub-seris, not series: sub-series
+   - Search no results: Add sub-series workflow
+       - Use static `sideprops` for Series
+       - Update sub-series static `sideprop` from `Name` to `Sub-series`
+
 
 ## Collection Page
 
