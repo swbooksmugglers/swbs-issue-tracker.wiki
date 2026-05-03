@@ -8,41 +8,43 @@
 
 ### User Management
 
-- [ ] Move `Add User` button to the same row as the Filter input on the Users datatable, have the button aligned right
+- [x] Move `Add User` button to the same row as the Filter input on the Users datatable, have the button aligned right
 - [ ] Users Datatable Filter input should use client side filter (like Search Results Filter input)
-- [ ] Delete User modal should have buttons arranged [Delete][Cancel]
-- [ ] Delete icon needs "Delete user" tooltip
+- [x] The filter input `slotprops` should use "Enter at least 3 characters"
+- [x] Delete User modal should have buttons arranged [Delete][Cancel]
+- [x] Delete icon needs "Delete user" tooltip
 
 ### Audit Log
 - [ ] Audit Log Datatable Filter input should use client side filter (like Search Results Filter input)
 - [ ] Audit Log detail modal the [Close] button should have an outline
+- [x] The filter input `slotprops` should use "Enter at least 3 characters"
 
 ### Archive Import
 
 - [ ] Organize buttons by Alphabetical sort
-- [ ] Book form modal use `sideprops` for each option
+- [ ] Book form modal use `slotprops` for each option
    - Used in ISBN Import & Manage Books
 
 ### Archive Management
 
 - [ ] Organize buttons by Alphabetical sort
 - [ ] Manage Authors, Manage Books, Manage Publishers, Manage Roles
-   - Use static `sideprops`
+   - Use static `slotprops`
 - [ ] Manage Exclusives
-   - Use static `sideprops` = Search by exclusive (Enter at least 3 characters)
+   - Use static `slotprops` = Search by exclusive (Enter at least 3 characters)
 - [ ] Manage Eras
-   - Use static `sideprops` = Search by era (Enter at least 3 characters)
+   - Use static `slotprops` = Search by era (Enter at least 3 characters)
 - [ ] Manage Series
    - Remove the sort order index
-   - Use static `sideprops` = Search by series (Enter at least 3 characters)
+   - Use static `slotprops` = Search by series (Enter at least 3 characters)
 - [ ] Manage Sub-series
-   - Use static `sideprops` = Search by sub-series (Enter at least 3 characters)
+   - Use static `slotprops` = Search by sub-series (Enter at least 3 characters)
    - Search success: results table should only show sub-seris, not series: sub-series
    - Search no results: Add sub-series workflow
-       - Use static `sideprops` for Series
-       - Update sub-series static `sideprop` from `Name` to `Sub-series`
+       - Use static `slotprops` for Series
+       - Update sub-series static `slotprops` from `Name` to `Sub-series`
 - [ ] Manage Collection Customizations
-   - Use static `sideprops` = Search by customizations (Enter at least 3 characters)
+   - Use static `slotprops` = Search by customizations (Enter at least 3 characters)
 - [ ] Manage Authors, Manage Publishers, Manage Roles, Manage Exclusives, Manage Eras, Manage Series, Manage Collection Customizations
    - No search results: Add `entity` workflow
        - Update static `sideprop` from `Name` to `entity name`
@@ -56,7 +58,7 @@
 
 ## Archive Page
 
-- [x] Filter input should use `sideprops` = Enter at least 3 characters
+- [x] Filter input should use `slotprops` = Enter at least 3 characters
 - [x] Use client side filtering
 
 
@@ -66,7 +68,7 @@
 - [x] Remove from collection modal should have buttons arranged [Remove][Cancel]
 - [ ] [Add configurable sort order](https://github.com/swbooksmugglers/swbs-issue-tracker/issues/21)
 - [x] Update layout of the Filter modal
-    - Use `sideprops` for each filter option
+    - Use `slotprops` for each filter option
     - Dropdown options should say `Any` if no option is selected
 
 ```
@@ -92,7 +94,7 @@ Customizations (multi-select)
 - [x] Added a streamlined Read Only ISBN Import for users
     - This also included a checkbox (checked by default) to also add to the user's collection
 - [x] Update layout of the Filter modal
-    - Use `sideprops` for each filter option
+    - Use `slotprops` for each filter option
     - Dropdown options should say `Any` if no option is selected
 
 ```
@@ -110,7 +112,7 @@ Exclusive | Limited Edition Type
 
 ## Support Modal
 
-- [x] All input fields need to use static `sideprops` current copy is correct
+- [x] All input fields need to use static `slotprops` current copy is correct
 
 ## About Modal
 
