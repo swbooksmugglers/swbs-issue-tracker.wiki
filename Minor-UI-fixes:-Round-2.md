@@ -56,8 +56,8 @@
 
 ## Archive Page
 
-- [ ] Filter input should use `sideprops` = Enter at least 3 characters
-- [ ] Use client side filtering
+- [x] Filter input should use `sideprops` = Enter at least 3 characters
+- [x] Use client side filtering
 
 
 ## Collection Page
