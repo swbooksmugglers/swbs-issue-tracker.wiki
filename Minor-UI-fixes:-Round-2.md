@@ -103,4 +103,8 @@ Exclusive | Limited Edition Type
 
 [Apply][Clear][Cancel]
 ```
+
+## Support Modal
+
+- [ ] All input fields need to use static `sideprops` current copy is correct
     
