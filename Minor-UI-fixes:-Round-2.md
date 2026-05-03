@@ -1,5 +1,9 @@
 # Minor Tweaks
 
+## Universal
+
+- [ ] Update `Book type` to `Format`
+
 ## Admin Page
 
 ### User Management
