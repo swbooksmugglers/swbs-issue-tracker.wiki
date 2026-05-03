@@ -110,7 +110,7 @@ Exclusive | Limited Edition Type
 
 ## Support Modal
 
-- [ ] All input fields need to use static `sideprops` current copy is correct
+- [x] All input fields need to use static `sideprops` current copy is correct
 
 ## About Modal
 
