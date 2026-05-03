@@ -1,5 +1,7 @@
 # User Titles
 
+Ticket: https://github.com/swbooksmugglers/swbs-issue-tracker/issues/23
+
 ## Affiliations
 
 Users can choose an affiliation in their profile, default would be set as `Jedi`.
