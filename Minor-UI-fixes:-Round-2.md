@@ -54,7 +54,7 @@
 
 - [ ] Get better SVG icons for Affiliations (48px max dimension)
     - Need to work with Light and Dark modes
-- [ ] Alphabetical sort order for Affiliations (left to right)
+- [x] Alphabetical sort order for Affiliations (left to right)
 
 ## Archive Page
 
