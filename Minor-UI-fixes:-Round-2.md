@@ -10,6 +10,7 @@
 
 ### Audit Log
 - [ ] Audit Log Datatable Filter input should use client side filter (like Search Results Filter input)
+- [ ] Audit Log detail modal the [Close] button should have an outline
 
 ### Archive Import
 
