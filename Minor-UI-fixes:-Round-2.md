@@ -42,7 +42,10 @@
        - Update static `sideprop` from `Name` to `entity name`
 
 
+## Profile Page
 
+- [ ] Get better SVG icons (48px max dimension)
+    - Need to work with Light and Dark modes
 
 ## Collection Page
 
