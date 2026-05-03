@@ -21,8 +21,8 @@
 
 ### Archive Import
 
-- [ ] Organize buttons by Alphabetical sort
-- [ ] Book form modal use `slotprops` for each option
+- [x] Organize buttons by Alphabetical sort
+- [x] Book form modal use `slotprops` for each option
    - Used in ISBN Import & Manage Books
 
 ### Archive Management
