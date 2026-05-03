@@ -6,6 +6,8 @@
 
 ## Global Search Results
 
-### No Results
+### Search Results Page
 
-- [ ] Current message is `These aren't the droids you're looking for.` should we change it? Was thinking of adding something like "The book was not found in our catalog. Would you like to add it?" -> introduce the streamlined ISBN Import for users.
+- [x] Added a streamlined Read Only ISBN Import for users
+    - This also included a checkbox (checked by default) to also add to the user's collection
+    
