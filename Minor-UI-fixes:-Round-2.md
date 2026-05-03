@@ -13,11 +13,13 @@
 
 ### Archive Import
 
+- [ ] Organize buttons by Alphabetical sort
 - [ ] Book form modal use `sideprops` for each option
    - Used in ISBN Import & Manage Books
 
 ### Archive Management
 
+- [ ] Organize buttons by Alphabetical sort
 - [ ] Manage Authors, Manage Books, Manage Publishers, Manage Roles
    - Use static `sideprops`
 - [ ] Manage Exclusives
