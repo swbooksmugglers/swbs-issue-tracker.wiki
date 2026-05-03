@@ -2,4 +2,7 @@
 
 ## Profile Page
 
-- [ ] user should be allowed to edit First Name and Last Name. Email can't be updated because we use that as the account identifier.
+- [ ] User should be allowed to `update` their First Name and Last Name
+    - Email can't be updated because we use that as the account identifier
+    - User can not delete First Name and Last Name
+    - Special characters will need to escaped or encoded
