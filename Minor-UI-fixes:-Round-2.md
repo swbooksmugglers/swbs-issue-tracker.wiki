@@ -62,8 +62,8 @@
 
 ## Collection Page
 
-- [ ] Book details modal the [Close] button should have an outline
-- [ ] Remove from collection modal should have buttons arranged [Remove][Cancel]
+- [x] Book details modal the [Close] button should have an outline
+- [x] Remove from collection modal should have buttons arranged [Remove][Cancel]
 - [ ] [Add configurable sort order](https://github.com/swbooksmugglers/swbs-issue-tracker/issues/21)
 - [x] Update layout of the Filter modal
     - Use `sideprops` for each filter option
