@@ -1,13 +1,12 @@
 # Proposed
 
-* [ ] continuity = `{ canon | legends }`
 * [ ] year = numeric + `{ bby | aby }`; this would need start on a negative (bby) - 0 battle of yavin - positive (aby) calculation
-
 
 ***
 
 # Completed
 
+* [x] continuity = `{ canon | legends }`
 * [x] series
 * [x] sub series
 * [x] era
