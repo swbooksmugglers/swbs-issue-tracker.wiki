@@ -12,6 +12,10 @@ Darth Plagueis
  - Essential Legends Paperback - Owned, unread
  - Inkstone - Owned, Unread, Never gonna read because it's a collectors item
 
+6.) Users currently pull books they own into their "Collected Items".  Do we allow users to pull books into their "UnCollected Items".  
+7.) If #6 is a Yes, then we need to think about what choices they get for them. Ex: Want to Read, Searching for Paperback, Searching for hardcover, Grail Item.
+8.) Maybe then we also allow users to mark a book available to sell, and system bounces both data sets off each other and sends message to person "searching for" and gives them the option to reach out.  BUT, then how do we protect people, so maybe what just started as a neat idea isn't actually feasible.  I still like 6/7 though, because i always add books i don't have to my list and i color code them differently.
+
 
 
 WIKI Page Comments:
