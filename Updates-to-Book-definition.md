@@ -2,6 +2,8 @@ Should we consider adding the following attributes to a book?
 
 ## Proposed
 
+* [ ] continuity = `{ canon | legends }`
+* [ ] year = numeric + `{ bby | aby }`; this would need start on a negative (bby) - 0 battle of yavin - positive (aby) calculation
 
 
 ***
