@@ -59,6 +59,7 @@
 - [ ] Update layout of the Filter modal
     - Use `sideprops` for each filter option
     - Dropdown options should say `Any` if no option is selected
+- [ ] Remove from collection modal should have buttons arranged [Remove][Cancel]
 
 ```
 Filter
