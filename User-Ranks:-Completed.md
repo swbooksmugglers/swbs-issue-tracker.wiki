@@ -35,6 +35,7 @@ Currently in the UI, we are displaying `Hello there, <username>`, the `Hello the
 ## Rank Progression 
 
 Users progress through the ranks using the number of items in their collection.
+JM: Guessing below is just an example.  Need to collect higher numbers than shown to be a Grand Moff of course.
 
 - 0 to 24
 - 25 to 49
