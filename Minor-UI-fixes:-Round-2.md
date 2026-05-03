@@ -27,25 +27,25 @@
 
 ### Archive Management
 
-- [ ] Organize buttons by Alphabetical sort
-- [ ] Manage Authors, Manage Books, Manage Publishers, Manage Roles
+- [x] Organize buttons by Alphabetical sort
+- [x] Manage Authors, Manage Books, Manage Publishers, Manage Roles
    - Use static `slotprops`
-- [ ] Manage Exclusives
-   - Use static `slotprops` = Search by exclusive (Enter at least 3 characters)
-- [ ] Manage Eras
-   - Use static `slotprops` = Search by era (Enter at least 3 characters)
+- [x] Manage Exclusives
+   - Use static `slotprops` = Enter at least 3 characters
+- [x] Manage Eras
+   - Use static `slotprops` = Enter at least 3 characters
 - [ ] Manage Series
-   - Remove the sort order index
-   - Use static `slotprops` = Search by series (Enter at least 3 characters)
+   - [ ] Remove the sort order index
+   - [x] Use static `slotprops` = Enter at least 3 characters
 - [ ] Manage Sub-series
-   - Use static `slotprops` = Search by sub-series (Enter at least 3 characters)
-   - Search success: results table should only show sub-seris, not series: sub-series
+   - [x] Use static `slotprops` = Enter at least 3 characters
+   - [ ] Search success: results table should only show sub-seris, not series: sub-series
    - Search no results: Add sub-series workflow
-       - Use static `slotprops` for Series
-       - Update sub-series static `slotprops` from `Name` to `Sub-series`
-- [ ] Manage Collection Customizations
-   - Use static `slotprops` = Search by customizations (Enter at least 3 characters)
-- [ ] Manage Authors, Manage Publishers, Manage Roles, Manage Exclusives, Manage Eras, Manage Series, Manage Collection Customizations
+       - [ ] Use static `slotprops` for Series
+       - [x] Update sub-series static `slotprops` from `Name` to `Sub-series`
+- [x] Manage Collection Customizations
+   - Use static `slotprops` = Enter at least 3 characters
+- [x] Manage Authors, Manage Publishers, Manage Roles, Manage Exclusives, Manage Eras, Manage Series, Manage Collection Customizations
    - No search results: Add `entity` workflow
        - Update static `sideprop` from `Name` to `entity name`
 
