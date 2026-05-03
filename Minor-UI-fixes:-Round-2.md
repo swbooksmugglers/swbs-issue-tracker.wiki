@@ -34,12 +34,12 @@
    - Use static `slotprops` = Enter at least 3 characters
 - [x] Manage Eras
    - Use static `slotprops` = Enter at least 3 characters
-- [ ] Manage Series
-   - [ ] Remove the sort order index
+- [x] Manage Series
+   - [x] ~~Remove the sort order index~~ REJECTED: we may want to apply a sort order to series
    - [x] Use static `slotprops` = Enter at least 3 characters
 - [ ] Manage Sub-series
    - [x] Use static `slotprops` = Enter at least 3 characters
-   - [ ] Search success: results table should only show sub-seris, not series: sub-series
+   - [ ] Search success: results table should only show sub-series, not series: sub-series
    - Search no results: Add sub-series workflow
        - [x] ~~Use static `slotprops` for Series~~ uses the autocomplete component - follows our standard ux pattern
        - [x] Update sub-series static `slotprops` from `Name` to `Sub-series`
