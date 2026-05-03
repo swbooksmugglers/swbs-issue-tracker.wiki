@@ -1,5 +1,11 @@
 # Minor Tweaks
 
+## Admin Page
+
+- [ ] Move `Add User` button to the same row as the Filter input on the Users datatable, have the button aligned right
+- [ ] Users Datatable Filter input should use client side filter (like Search Results Filter input)
+- [ ] Audit Log Datatable Filter input should use client side filter (like Search Results Filter input)
+
 ## Collection Page
 
 - [ ] Update layout of the Filter modal
