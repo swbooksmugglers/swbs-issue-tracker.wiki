@@ -6,6 +6,8 @@
 - [ ] Users Datatable Filter input should use client side filter (like Search Results Filter input)
 - [ ] Delete User modal should have buttons arranged [Delete][Cancel]
 - [ ] Audit Log Datatable Filter input should use client side filter (like Search Results Filter input)
+- [ ] Book form modal use `sideprops` for each option
+- [ ] Manage Series, remove the sort order index
 
 ## Collection Page
 
