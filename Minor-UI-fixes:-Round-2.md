@@ -110,5 +110,5 @@ Exclusive | Limited Edition Type
 
 ## About Modal
 
-- [ ][Finalize content & versioning](https://github.com/swbooksmugglers/swbs-issue-tracker/issues/9)
+- [ ] [Finalize content & versioning](https://github.com/swbooksmugglers/swbs-issue-tracker/issues/9)
     
