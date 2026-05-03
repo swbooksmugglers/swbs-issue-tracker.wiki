@@ -2,7 +2,7 @@
 
 ## Universal
 
-- [ ] Update `Book type` to `Format`
+- [x] Update `Book type` to `Format`
 
 ## Admin Page
 
