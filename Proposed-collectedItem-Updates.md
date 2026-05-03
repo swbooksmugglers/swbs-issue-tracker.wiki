@@ -12,8 +12,8 @@
 
 ## Other
 
-- [ ] Sold price
-- [ ] Sold date
+- [x] Sold price
+- [x] Sold date
 - [ ] Update reading status to these values `{ Not Started (default) | In Progress | Finished | Did Not Finish }`
     - Default set when book added to collection    
     - Currently we have `{ Read | TBR | DNF }`
