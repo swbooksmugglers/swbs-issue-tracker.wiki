@@ -2,11 +2,22 @@
 
 ## Admin Page
 
+### User Management
+
 - [ ] Move `Add User` button to the same row as the Filter input on the Users datatable, have the button aligned right
 - [ ] Users Datatable Filter input should use client side filter (like Search Results Filter input)
 - [ ] Delete User modal should have buttons arranged [Delete][Cancel]
+
+### Audit Log
 - [ ] Audit Log Datatable Filter input should use client side filter (like Search Results Filter input)
+
+### Archive Import
+
 - [ ] Book form modal use `sideprops` for each option
+   - Used in ISBN Import & Manage Books
+
+### Archive Management
+
 - [ ] Manage Authors, Manage Books, Manage Publishers, Manage Roles
    - Use static `sideprops`
 - [ ] Manage Exclusives
