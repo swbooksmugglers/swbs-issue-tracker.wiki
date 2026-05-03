@@ -1,3 +1,5 @@
+# Proposed
+
 ## Rating
 
 - [ ] User rating (1-5) -> this should be universal on the app so we can display a user's ratings compared to the avg community ratings
@@ -15,3 +17,6 @@
 - [ ] Update reading status to these values `{ Not Started (default) | In Progress | Finished | Did Not Finish }`
     - Default set when book added to collection    
     - Currently we have `{ Read | TBR | DNF }`
+
+# Completed
+
