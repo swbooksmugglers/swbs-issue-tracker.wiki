@@ -11,3 +11,7 @@
     - Email can't be updated because we use that as the account identifier
     - User can not delete First Name and Last Name
     - Special characters will need to escaped or encoded
+
+## Admin Page
+
+- [ ] Needs a manage format feature to add/create/delete book formats
