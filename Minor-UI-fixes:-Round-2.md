@@ -9,14 +9,14 @@
 ### User Management
 
 - [x] Move `Add User` button to the same row as the Filter input on the Users datatable, have the button aligned right
-- [ ] Users Datatable Filter input should use client side filter (like Search Results Filter input)
+- [x] Users Datatable Filter input should use client side filter (like Search Results Filter input)
 - [x] The filter input `slotprops` should use "Enter at least 3 characters"
 - [x] Delete User modal should have buttons arranged [Delete][Cancel]
 - [x] Delete icon needs "Delete user" tooltip
 
 ### Audit Log
-- [ ] Audit Log Datatable Filter input should use client side filter (like Search Results Filter input)
-- [ ] Audit Log detail modal the [Close] button should have an outline
+- [x] ~~Audit Log Datatable Filter input should use client side filter (like Search Results Filter input)~~ after review decided it was better to use server side filtering for this use case
+- [x] Audit Log detail modal the [Close] button should have an outline
 - [x] The filter input `slotprops` should use "Enter at least 3 characters"
 
 ### Archive Import
