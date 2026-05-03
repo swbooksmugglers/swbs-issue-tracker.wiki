@@ -22,6 +22,13 @@
    - Search no results: Add sub-series workflow
        - Use static `sideprops` for Series
        - Update sub-series static `sideprop` from `Name` to `Sub-series`
+- [ ] Manage Collection Customizations
+   - Use static `sideprops` = Search by customizations (Enter at least 3 characters)
+- [ ] Manage Authors, Manage Publishers, Manage Roles, Manage Exclusives, Manage Eras, Manage Series, Manage Collection Customizations
+   - No search results: Add `entity` workflow
+       - Update static `sideprop` from `Name` to `entity name`
+
+
 
 
 ## Collection Page
