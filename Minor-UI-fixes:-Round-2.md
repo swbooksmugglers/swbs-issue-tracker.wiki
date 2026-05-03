@@ -107,4 +107,8 @@ Exclusive | Limited Edition Type
 ## Support Modal
 
 - [ ] All input fields need to use static `sideprops` current copy is correct
+
+## About Modal
+
+- [Finalize content & versioning](https://github.com/swbooksmugglers/swbs-issue-tracker/issues/9)
     
