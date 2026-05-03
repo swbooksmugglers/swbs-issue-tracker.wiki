@@ -41,7 +41,7 @@
    - [x] Use static `slotprops` = Enter at least 3 characters
    - [ ] Search success: results table should only show sub-seris, not series: sub-series
    - Search no results: Add sub-series workflow
-       - [ ] Use static `slotprops` for Series
+       - [x] ~~Use static `slotprops` for Series~~ uses the autocomplete component - follows our standard ux pattern
        - [x] Update sub-series static `slotprops` from `Name` to `Sub-series`
 - [x] Manage Collection Customizations
    - Use static `slotprops` = Enter at least 3 characters
