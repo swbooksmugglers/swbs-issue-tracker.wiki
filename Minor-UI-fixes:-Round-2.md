@@ -2,7 +2,7 @@
 
 ## Collection Page
 
-- [] Update layout of the Filter modal
+- [ ] Update layout of the Filter modal
     - Use `sideprops` for each filter option
     - Dropdown options should say `Any` if no option is selected
 
