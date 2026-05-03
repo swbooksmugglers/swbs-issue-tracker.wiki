@@ -48,6 +48,12 @@
     - Need to work with Light and Dark modes
 - [ ] Alphabetical sort order for Affiliations (left to right)
 
+## Archive Page
+
+- [ ] Filter input should use `sideprops` = Enter at least 3 characters
+- [ ] Use client side filtering
+
+
 ## Collection Page
 
 - [ ] Update layout of the Filter modal
