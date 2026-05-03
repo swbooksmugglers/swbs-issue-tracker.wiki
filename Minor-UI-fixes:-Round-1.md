@@ -2,7 +2,7 @@
 
 Fixes below are completed in (ui‐nits‐1) branch, see: https://github.com/swbooksmugglers/swbs-issue-tracker/issues/22
 
-Use [Minor UI fixes: Round 2] for new ideas/bug fixes.
+Use [Minor UI fixes: Round 2](https://github.com/swbooksmugglers/swbs-issue-tracker/wiki/Minor-UI-fixes:-Round-2) for new ideas/bug fixes.
 
 ### General UI
 
