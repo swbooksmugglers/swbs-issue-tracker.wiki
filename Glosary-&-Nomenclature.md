@@ -3,7 +3,7 @@
 
 ## A
 
-Archive - Full Collected Set of Books and Data (not editable by non-priveleged users)
+Archive - Full collected set of books and data (not editable by non-priveleged users)
 
 ## C
 
