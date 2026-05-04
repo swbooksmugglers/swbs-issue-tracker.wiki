@@ -2,7 +2,7 @@
 
 ## Header
 
-- [ ] Embed Star Jedi font for the Logo
+- [x] Embed Star Jedi font for the Logo
     - Ensure set colors compatible in `Light` and `Dark` modes
 
 ## Profile Page
