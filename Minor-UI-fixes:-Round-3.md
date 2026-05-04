@@ -14,4 +14,4 @@
 
 ## Admin Page
 
-- [ ] Needs a manage format feature to add/create/delete book formats
+- [x] Needs a manage format feature to add/create/delete book formats
