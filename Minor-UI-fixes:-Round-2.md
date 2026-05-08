@@ -39,7 +39,7 @@
    - [x] Use static `slotprops` = Enter at least 3 characters
 - [ ] Manage Sub-series
    - [x] Use static `slotprops` = Enter at least 3 characters
-   - [ ] Search success: results table should only show sub-series, not series: sub-series
+   - [x] NOT APPLICABLE ANYMORE: Search success: results table should only show sub-series, not series: sub-series
    - Search no results: Add sub-series workflow
        - [x] ~~Use static `slotprops` for Series~~ uses the autocomplete component - follows our standard ux pattern
        - [x] Update sub-series static `slotprops` from `Name` to `Sub-series`
@@ -52,7 +52,7 @@
 
 ## Profile Page
 
-- [ ] Get better SVG icons for Affiliations (48px max dimension)
+- [x] Get better SVG icons for Affiliations (48px max dimension)
     - Need to work with Light and Dark modes
 - [x] Alphabetical sort order for Affiliations (left to right)
 
@@ -66,7 +66,7 @@
 
 - [x] Book details modal the [Close] button should have an outline
 - [x] Remove from collection modal should have buttons arranged [Remove][Cancel]
-- [ ] [Add configurable sort order](https://github.com/swbooksmugglers/swbs-issue-tracker/issues/21)
+- [x] [Add configurable sort order](https://github.com/swbooksmugglers/swbs-issue-tracker/issues/21)
 - [x] Update layout of the Filter modal
     - Use `slotprops` for each filter option
     - Dropdown options should say `Any` if no option is selected
