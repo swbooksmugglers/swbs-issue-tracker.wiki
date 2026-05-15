@@ -4,7 +4,7 @@ Archive = Full Collected Set of Books and Data
 THOUGHTS/IDEAS:
 1. Need to Create a FAQ Page
 2. Need to Create a Terms/Abbreviations Page
-3. Friend Lists - Are we going to allow friends or even groups?
+3. Friend Lists - Are we going to allow friends or even groups? **[HW: Still thinking about the social features, friends, privacy settings, what gets shared to friends or the public community etc.]**
 4. Privacy Settings - Even if I'm friends, do I allow the sharing of my collection with others?  (Is that to touchy of a subject that we don't even want to get in the middle of or deal with?)
 5. **[HW: this is already supported with the Reading List feature]**
 How do we keep track of the ACTUAL # of titles that exist and what has been read by the users?  Example, 1000 titles exist in the entire timeline, but I also own 5 copies of Darth Plagueis. How do we code system to track that I've read that title, but my collector's editions will be unread.  Does special editions all roll up to the Master Data level.  Maybe a way to think of it is that the "Master Data" consists of 1 Version of that title for true data accuracy.
