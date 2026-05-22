@@ -1,14 +1,60 @@
+# ScraperAPI
 
-Structured Data API Endpoints
 
-Amazon Product
+
+Using the `Structured Data API Endpoints` option.
+
+## Amazon Search
 
 Request:
 
 ```
 import requests
 
-payload = { 'api_key': 'e10667bbf6cc6a6bfb39926614e9fdde', 'asin': '1302923048', 'country_code': 'us', 'tld': 'com' }
+payload = { 'api_key': '<api-key>', 'query': '‎9781302923044', 'country_code': 'us', 'tld': 'com' }
+r = requests.get('https://api.scraperapi.com/structured/amazon/search/v1', params=payload)
+print(r.text)
+```
+
+Response
+
+```
+{
+  "results": [
+    {
+      "type": "search_product",
+      "position": 1,
+      "asin": "1302923048",
+      "name": "STAR WARS: DOCTOR APHRA VOL. 1 - FORTUNE AND FATE",
+      "image": "https://m.media-amazon.com/images/I/81eAvuMpCUL.jpg",
+      "has_prime": false,
+      "is_best_seller": false,
+      "is_amazon_choice": false,
+      "is_limited_deal": false,
+      "stars": 4.5,
+      "total_reviews": 335,
+      "url": "https://www.amazon.com/STAR-WARS-DOCTOR-APHRA-FORTUNE/dp/1302923048/ref=sr_1_1?dib=eyJ2IjoiMSJ9.eXY-ocggXD82954gi5fs-A.TzQFpxhgEcYPlMafkhznDl3GYoNoGj4Aewn5E8HGVQo&dib_tag=se&keywords=%E2%80%8E9781302923044&qid=1779463396&sr=8-1",
+      "availability_quantity": 1,
+      "spec": {},
+      "price_string": "$21.98$0.00",
+      "price_symbol": "$",
+      "price": 21.98
+    }
+  ],
+  "explore_more_items": [],
+  "next_pages": []
+}
+```
+
+
+## Amazon Product
+
+Request:
+
+```
+import requests
+
+payload = { 'api_key': '<api-key>', 'asin': '1302923048', 'country_code': 'us', 'tld': 'com' }
 r = requests.get('https://api.scraperapi.com/structured/amazon/product/v1', params=payload)
 print(r.text)
 
