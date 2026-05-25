@@ -29,3 +29,5 @@
 | New Jedi Order | 25 ABY | 37 ABY |
 | Legacy | 37 ABY | TBD |
 
+Legends Publishing Eras: https://starwars.fandom.com/wiki/List_of_publishing_eras
+
