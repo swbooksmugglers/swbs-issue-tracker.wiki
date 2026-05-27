@@ -1,4 +1,4 @@
-# Minor tweaks - COMPLETED DO NOT ADD TO THIS PAGE
+# Minor tweaks
 
 Fixes below are completed in (ui‐nits‐1) branch, see: https://github.com/swbooksmugglers/swbs-issue-tracker/issues/22
 
