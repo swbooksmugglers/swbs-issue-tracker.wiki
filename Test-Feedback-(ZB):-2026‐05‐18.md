@@ -1,3 +1,5 @@
+## General Feedback
+
 **How easy was the site to navigate and use?**
 
 Yes, it was quite simple and easy to use
@@ -10,9 +12,9 @@ Yes, everything was easy to find
 
 I will likely use this for my collection once it gets fully integrated. I really like the platform
 
-**Did you encounter any bugs, errors, or confusing behavior?**
+Overall, I LOVE this idea and I think it will be incredibly useful
 
-Everything worked well except when importing some books. Either no cover was generated or in the case of two of the Tales books, it didn't generate the names of the books when I used the ISBN numbers - 9781439564004
+## Improvements
 
 **What improvements or changes would you suggest?**
 
@@ -30,4 +32,8 @@ Everything worked well except when importing some books. Either no cover was gen
 12. [**DONE**] Expanding on #6: With multiple editions for each book being listed one after another, the database is going to become cumbersome and overwhelming if the books aren't compiled by title
 13. Can the website have an Excel generator or some way to download the collection into a storable file?
 
-Overall, I LOVE this idea and I think it will be incredibly useful
+## Bugs
+
+**Did you encounter any bugs, errors, or confusing behavior?**
+
+Everything worked well except when importing some books. Either no cover was generated or in the case of two of the Tales books, it didn't generate the names of the books when I used the ISBN numbers - 9781439564004
