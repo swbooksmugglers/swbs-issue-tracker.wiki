@@ -1,10 +1,11 @@
 Definition:
 Archive = Full Collected Set of Books and Data
 
-THOUGHTS/IDEAS:
+## THOUGHTS/IDEAS:
+
 1. Need to Create a FAQ Page
 
-Added a placeholder
+Added a placeholder, but definitely need more content.
 
 2. Need to Create a Terms/Abbreviations Page
 
