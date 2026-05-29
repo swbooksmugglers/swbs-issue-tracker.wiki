@@ -26,7 +26,7 @@ Everything worked well except when importing some books. Either no cover was gen
 8. [**FIXED: added Audio CD format**] Not sure why AotC audio is called Other
 9. How long do you have to be on the site to move up in your ranking?
 10. [**DONE**] For Fiction collections that include both DU and EU, what is the category that should be used? Canon or Legends? There should be an option for both if the book contains both 
-11. [**DONE: TPB, hardcovers & epic collection are added now**] What about comics? Will TPB, Hardcovers, and Epic collections be added? 
+11. [**PARTIAL DONE: TPB, hardcovers & epic collection are added now**] What about comics? Will TPB, Hardcovers, and Epic collections be added? 
 12. [**DONE**] Expanding on #6: With multiple editions for each book being listed one after another, the database is going to become cumbersome and overwhelming if the books aren't compiled by title
 13. Can the website have an Excel generator or some way to download the collection into a storable file?
 
