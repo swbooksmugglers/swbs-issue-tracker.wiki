@@ -12,6 +12,8 @@ Yes. Features were easy to find & use. I was able to start adding to my collecti
 
 I like that everything is in one place. It seems like this site will be the go-to for collectors, especially when it comes to FAQs the community has. Such as gutter codes, differing editions, etc. Being able to add your collection and make notes on your books is an added plus.
 
+## Improvements
+
 **What improvements or changes would you suggest?**
 
 I personally prefer to organize my collection in timeline order, but it is easy to access the timeline tab and view the timeline separate from my collection.  
@@ -27,6 +29,8 @@ I think alphabetical makes more sense for the website (along with the other filt
 It would be great if there was a real time estimated "worth" tracker or at a minimum, an "amount paid" section so collector's could keep track of what they have spent & what their collection is worth. This would come in handy for those looking to get their libraries insured. 
 
 A "worth" tracker would be great for those looking to sell their collection as well and would help establish baseline $$.  Could help buyers understand the economy better so they don't get slighted. For Example:  Thrawn Ascendancy 1 (Collector's Edition) usually goes for $1,000.  So that would be the "worth".  It would be an approximation.  So if someone comes across a listing for above or below that amount, they would know if it was a good or bad deal.  However, the issue with this is that it would require a lot of updates as the market shifts.  Perhaps a cool future idea or a separate section all together.
+
+## Bugs
 
 **Did you encounter any bugs, errors, or confusing behavior?**
 
