@@ -23,9 +23,9 @@ Like the most - the timeline... really helps to get the whole list in one place,
 1. [**DONE**] I added Inferno Squad, exclusive.  Edited to signed status of "signature only" but the main page still says the signed status of "unsigned".
     1. same with other added books.
 
-1. not really a "bug" per se... but in the profile, "Color Mode" is spelled in the British "Colour" way... intentional? Is this a copy from a part of British programming? :) 
+1. not really a "bug" per se... but in the profile, "Color Mode" is spelled in the British "Colour" way... intentional? Is this a copy from a part of British programming? :) [**HW: I'm Canadian, so I prefer the British spelling :)**]
 
-1. FAQ goes to a 
+1. FAQ goes to a [**HW: FAQ goes to what???**]
 
 1. Enhancements for "my library":
     1. Add a quantity field
