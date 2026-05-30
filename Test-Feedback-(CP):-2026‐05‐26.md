@@ -22,7 +22,7 @@ I think alphabetical makes more sense for the website (along with the other filt
 
 [**DONE**] For example: Jedi Apprentice 1, Jedi Apprentice 10, Jedi Apprentice 2. The site arranges them based on the first number. In order to get these titles to arrange properly, you would have to label them "Jedi Apprentice 01", "Jedi Apprentice 02", ... "Jedi Apprentice 10". I ran into this issue with my film collection. Making the numbering system start at 00 fixed my dilemma.
 
-[HW: this is known as "natural sort" in programming circles"]
+[HW: this is known as "natural sort" in programming circles]
 
 **What additional information or details would you like to annotate or track for books in your collection?**
 
