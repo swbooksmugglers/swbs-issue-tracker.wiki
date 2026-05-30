@@ -10,7 +10,7 @@ Like the most - the timeline... really helps to get the whole list in one place,
 
 ## Improvements
 
-- [**DONE - but we need to source better images**] Having the option to click on the picture to enlarge
+- [**DONE - but we may need to source better images**] Having the option to click on the picture to enlarge
 - [**DONE**] Having the ability to submit a suggestion for an additional variant to add (such as proof, or pre-copy).  I see the ISBN import feature, but are everyone's additions going to be added to the database as a whole and pushed out to an updated site, or is the ISBN import for personal use only?  By suggesting a full "add", it causes a lot more work for the owner (you?) but it gives potentially valuable insight to those who might not have known about the book otherwise. **[HW: After some thought, I decided to switch the ISBN Import to Request Title. This gives the admin & mods more control over the quality of data being added to the database.]**
 - [**DONE**] Filter to allow more than one choice
 - [**DONE**] Filter to allow to "exclude" of existing filter options types
