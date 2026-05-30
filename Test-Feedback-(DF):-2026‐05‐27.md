@@ -29,6 +29,6 @@ Like the most - the timeline... really helps to get the whole list in one place,
 
 1. Enhancements for "my library":
     1. Add a quantity field [**HW: users can add multiple copies of the same book/format/variant to their collection, not sure if this is needed.**]
-    1. additional filter parameters like Comics, ELC's or Manga, or a customized filter window
-    1. Add an additional copy field for purchase price (for the 2nd or 3rd copy), though tough when one copy is signed, another is not.  You sold a copy, but does that take it out of your inventory/collection?
-    1. Add a location field (hey, if your collection is big enough -  you might not find what you're looking for super quick)
+    1. additional filter parameters like Comics, ELC's or Manga, or a customized filter window [**HW: always open to more filter options, we just need to define the options**]
+    1. Add an additional copy field for purchase price (for the 2nd or 3rd copy), though tough when one copy is signed, another is not.  You sold a copy, but does that take it out of your inventory/collection? [**HW: see above about allowing dupes in the collection**]
+    1. Add a location field (hey, if your collection is big enough -  you might not find what you're looking for super quick) [**HW: notes section can be used for this?**]
