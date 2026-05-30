@@ -19,7 +19,7 @@ What improvements or changes would you suggest?
 [**DONE**] For the Special Edition books, having the covers match the actual editions would be helpful (Inkstone as an example); would make things easier at a glance. 
 
 Also, maybe the option to add books to a:
-- wish list
+- wish list **[HW: added to roadmap]**
 - [**DONE**] TBR list
 
 **What additional information or details would you like to annotate or track for books in your collection?**
