@@ -30,6 +30,8 @@ It would be great if there was a real time estimated "worth" tracker or at a min
 
 A "worth" tracker would be great for those looking to sell their collection as well and would help establish baseline $$.  Could help buyers understand the economy better so they don't get slighted. For Example:  Thrawn Ascendancy 1 (Collector's Edition) usually goes for $1,000.  So that would be the "worth".  It would be an approximation.  So if someone comes across a listing for above or below that amount, they would know if it was a good or bad deal.  However, the issue with this is that it would require a lot of updates as the market shifts.  Perhaps a cool future idea or a separate section all together.
 
+[HW: Interesting idea, we'd have to capture daily snapshots of sold prices so we could plot the value trend over time, we could also display recent confirmed sales so the user would know the current market price]
+
 ## Bugs
 
 **Did you encounter any bugs, errors, or confusing behavior?**
