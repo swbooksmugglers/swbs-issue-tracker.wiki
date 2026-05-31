@@ -26,7 +26,7 @@ Like the most - the timeline... really helps to get the whole list in one place,
 
 1. not really a "bug" per se... but in the profile, "Color Mode" is spelled in the British "Colour" way... intentional? Is this a copy from a part of British programming? :) [**HW: I'm Canadian, so I prefer the British spelling, but changed it the US spelling.**]
 
-1. FAQ goes to a [**HW: FAQ goes to what???**]
+1. FAQ goes to a [**HW: FAQ goes to what?**]
 
 1. Enhancements for "my library":
     1. Add a quantity field [**HW: users can add multiple copies of the same book/format/variant to their collection, not sure if this is needed.**]
