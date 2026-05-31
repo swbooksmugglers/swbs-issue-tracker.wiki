@@ -12,6 +12,8 @@ Yes. Features were easy to find & use. I was able to start adding to my collecti
 
 I like that everything is in one place. It seems like this site will be the go-to for collectors, especially when it comes to FAQs the community has. Such as gutter codes, differing editions, etc. Being able to add your collection and make notes on your books is an added plus.
 
+OVERALL:  This is an incredible feat. I know quite a few collector's who will be foaming at the mouth over this website. It is a great idea and so far well-executed. Great work!
+
 ## Improvements
 
 **What improvements or changes would you suggest?**
@@ -37,5 +39,3 @@ A "worth" tracker would be great for those looking to sell their collection as w
 **Did you encounter any bugs, errors, or confusing behavior?**
 
 I had to reset my password a second time, but that was easy to do. I could've sworn I entered all of my information correctly, but it just wouldn't take. Could just be user error. Other than that, everything appears to be working well. I will continue to use the site and add books to my collection.
-
-OVERALL:  This is an incredible feat. I know quite a few collector's who will be foaming at the mouth over this website. It is a great idea and so far well-executed. Great work!
