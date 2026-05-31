@@ -17,7 +17,7 @@ Like the most - the timeline... really helps to get the whole list in one place,
 - [**DONE**] Filter to allow to "exclude" of existing filter options types
     - [**DONE - added reading audience**] such as "comics", "toddler" books are off the list leaving young adult/adult type novels for example 
 - Published date for sorting order
-- Contact "us" link for submitting questions/feedback/issues after launch
+- Contact "us" link for submitting questions/feedback/issues after launch [**HW: There is a Submit a Bug feature in the menu, perhaps it's too hidden?**]
 
 ## Bugs:
 
