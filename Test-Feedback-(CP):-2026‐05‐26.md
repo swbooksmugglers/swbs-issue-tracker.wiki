@@ -24,7 +24,7 @@ I think alphabetical makes more sense for the website (along with the other filt
 
 [**DONE**] For example: Jedi Apprentice 1, Jedi Apprentice 10, Jedi Apprentice 2. The site arranges them based on the first number. In order to get these titles to arrange properly, you would have to label them "Jedi Apprentice 01", "Jedi Apprentice 02", ... "Jedi Apprentice 10". I ran into this issue with my film collection. Making the numbering system start at 00 fixed my dilemma.
 
-[HW: this is known as "natural sort" bug]
+[**HW: this is known as "natural sort" bug**]
 
 **What additional information or details would you like to annotate or track for books in your collection?**
 
@@ -32,7 +32,7 @@ It would be great if there was a real time estimated "worth" tracker or at a min
 
 A "worth" tracker would be great for those looking to sell their collection as well and would help establish baseline $$.  Could help buyers understand the economy better so they don't get slighted. For Example:  Thrawn Ascendancy 1 (Collector's Edition) usually goes for $1,000.  So that would be the "worth".  It would be an approximation.  So if someone comes across a listing for above or below that amount, they would know if it was a good or bad deal.  However, the issue with this is that it would require a lot of updates as the market shifts.  Perhaps a cool future idea or a separate section all together.
 
-[HW: Interesting idea, we'd have to capture daily snapshots of sold prices so we could plot the value trend over time, we could also display recent confirmed sales so the user would know the current market price]
+[**HW: Interesting idea, we'd have to capture daily snapshots of sold prices so we could plot the value trend over time, we could also display recent confirmed sales so the user would know the current market price. Adding this to the roadmap, I'll need to investigate.**]
 
 ## Bugs
 
