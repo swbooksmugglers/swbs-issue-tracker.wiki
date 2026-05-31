@@ -37,3 +37,5 @@ Overall, I LOVE this idea and I think it will be incredibly useful
 **Did you encounter any bugs, errors, or confusing behavior?**
 
 Everything worked well except when importing some books. Either no cover was generated or in the case of two of the Tales books, it didn't generate the names of the books when I used the ISBN numbers - 9781439564004 **[HW: it performs an ISBN search against Google books, the book details & cover art are returned by Google.]**
+
+**NOTE:** I decided to replace the ISBN Import with a Request Title feature, this was done so that I could preserve the data quality being added to the database. Only admin or moderator accounts will have the ability to add data to the catalog.
