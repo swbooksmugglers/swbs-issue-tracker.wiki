@@ -10,6 +10,7 @@ Like the most - the timeline... really helps to get the whole list in one place,
 
 ## Improvements
 
+- [**DONE - added data export to settings page**] What happens if the website ever goes away... does all my time/effort in adding my collection go away with it?  Any download/export function?
 - [**DONE - but we may need to source better images**] Having the option to click on the picture to enlarge
 - [**DONE**] Having the ability to submit a suggestion for an additional variant to add (such as proof, or pre-copy).  I see the ISBN import feature, but are everyone's additions going to be added to the database as a whole and pushed out to an updated site, or is the ISBN import for personal use only?  By suggesting a full "add", it causes a lot more work for the owner (you?) but it gives potentially valuable insight to those who might not have known about the book otherwise. **[HW: After some thought, I decided to switch the ISBN Import to Request Title. This gives the admin & mods more control over the quality of data being added to the database.]**
 - [**DONE**] Filter to allow more than one choice
@@ -23,7 +24,7 @@ Like the most - the timeline... really helps to get the whole list in one place,
 1. [**DONE**] I added Inferno Squad, exclusive.  Edited to signed status of "signature only" but the main page still says the signed status of "unsigned".
     1. same with other added books.
 
-1. not really a "bug" per se... but in the profile, "Color Mode" is spelled in the British "Colour" way... intentional? Is this a copy from a part of British programming? :) [**HW: I'm Canadian, so I prefer the British spelling :)**]
+1. not really a "bug" per se... but in the profile, "Color Mode" is spelled in the British "Colour" way... intentional? Is this a copy from a part of British programming? :) [**HW: I'm Canadian, so I prefer the British spelling, but changed it the US spelling.**]
 
 1. FAQ goes to a [**HW: FAQ goes to what???**]
 
