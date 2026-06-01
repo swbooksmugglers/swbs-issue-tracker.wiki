@@ -21,7 +21,7 @@ Overall, I LOVE this idea and I think it will be incredibly useful
 1. Can we collect credits through Facebook activity? **[HW: I briefly looked into FB integration, they seem to have changed their TOS and require you to provide a registered business license & info to get access to their APIs]**
 2. Have an All button when searching titles, not just up to 50 **[HW: pagination was added for page performance. I've updated the default size to 25. The page size options have also been updated to 25, 50, 100, 200]**
 3. [**DONE - added as Formats**] Need an ARC and eARC option in the filter
-4. [**DONE - Edit My Book now let's a user indicate if their book as a legends; but if the book was published with a banner, the user can't edit the legend banner**] Should have Legends banner and non-legends banner options for each EU book
+4. [**DONE - Edit My Book now let's a user indicate if their book has a legends banner; but if the book was published with a banner, the user can't edit the legend banner**] Should have Legends banner and non-legends banner options for each EU book
 5. [**DONE**] Should make the book clickable on a computer like it is on mobile.
 6. [**DONE**] Goodreads has different cover options. Could you compile all books under one heading, then dropdown cover options become available?
 7. [**DONE**] Some books are in twice for the same format and cover, so it is hard to tell which version I am looking at. The heading for a book needs to tell the edition type without having to click the 3 dots – ie Goldsboro, Inkstone, BN exclusive, etc. The list of books makes it hard to tell what is a special edition. They just say the same words. Is there a way to tell more details about each book in the search without having to click extra buttons?
