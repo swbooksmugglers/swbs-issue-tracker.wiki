@@ -22,8 +22,8 @@ Overall, I LOVE this idea and I think it will be incredibly useful
 2. Have an All button when searching titles, not just up to 50 **[HW: pagination was added for page performance. I've updated the default size to 25. The page size options have also been updated to 25, 50, 100, 200]**
 3. [**DONE - added as Formats**] Need an ARC and eARC option in the filter
 4. [**DONE - Edit My Book now let's a user indicate if their book has a legends banner; but if the book was published with a banner, the user can't edit the legend banner**] Should have Legends banner and non-legends banner options for each EU book
-5. [**DONE**] Should make the book clickable on a computer like it is on mobile.
-6. [**DONE**] Goodreads has different cover options. Could you compile all books under one heading, then dropdown cover options become available?
+5. Should make the book clickable on a computer like it is on mobile. [**HW: had an initial version of this working, but didn't quite like it, so removed it. May revisit this in the future**]
+6. [**DONE - grouping by Title & Author with formats/variants**] Goodreads has different cover options. Could you compile all books under one heading, then dropdown cover options become available?
 7. [**DONE**] Some books are in twice for the same format and cover, so it is hard to tell which version I am looking at. The heading for a book needs to tell the edition type without having to click the 3 dots – ie Goldsboro, Inkstone, BN exclusive, etc. The list of books makes it hard to tell what is a special edition. They just say the same words. Is there a way to tell more details about each book in the search without having to click extra buttons?
 8. [**FIXED: added Audio CD format**] Not sure why AotC audio is called Other
 9. How long do you have to be on the site to move up in your ranking? **[HW: currently based on your site activity]**
