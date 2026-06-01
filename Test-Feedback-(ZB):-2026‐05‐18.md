@@ -31,6 +31,7 @@ Overall, I LOVE this idea and I think it will be incredibly useful
 11. [**PARTIAL DONE: TPB, hardcovers & epic collection are added now**] What about comics? Will TPB, Hardcovers, and Epic collections be added? 
 12. [**DONE**] Expanding on #6: With multiple editions for each book being listed one after another, the database is going to become cumbersome and overwhelming if the books aren't compiled by title
 13. [**DONE - added to settings page**] Can the website have an Excel generator or some way to download the collection into a storable file?
+14. [**DONE - you can now add your number, it will display in view details & the collection page**] Can we add our own numbers for the limited edition books in the Edit My Book feature?
 
 ## Bugs
 
