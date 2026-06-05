@@ -80,31 +80,47 @@ https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/series?seri
 ]
 ```
 
-Search for Authors using onTour = true and authorLastInitial = z
+Search for Authors using onTour = true and propertyName = Star Wars (R)
 ```
-https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/authors?suppressLinks=true&onTour=true&authorLastInitial=z&api_key=<api-key>
+https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/authors?suppressLinks=true&propertyName=Star+Wars+%28R%29&onTour=true&api_key=<api-key>
 ```
 
-Response - shows all the authors with last name initial Z going on tour.
+Response
 ```
 {
     "status": "ok",
-    "recordCount": 1,
-    "startTimestamp": "2026-06-05T03:20:29Z",
-    "endTimestamp": "2026-06-05T03:20:29Z",
-    "timeTaken": 158,
+    "recordCount": 2,
+    "startTimestamp": "2026-06-05T03:50:51Z",
+    "endTimestamp": "2026-06-05T03:50:51Z",
+    "timeTaken": 54,
     "data": {
         "authors": [{
-            "authorId": 2136249,
-            "display": "Dave Zirin",
-            "first": "Dave",
-            "last": "Zirin",
+            "authorId": 258110,
+            "display": "Kiersten White",
+            "first": "Kiersten",
+            "last": "White",
             "company": {
                 "key": "R_H",
                 "value": null
             },
             "clientSourceId": 0,
-            "seoFriendlyUrl": "/authors/2136249/dave-zirin",
+            "seoFriendlyUrl": "/authors/258110/kiersten-white",
+            "contribRoleCode": null,
+            "contribRoleDesc": null,
+            "primaryFlag": null,
+            "_embeds": null,
+            "_links": []
+        }, {
+            "authorId": 2142582,
+            "display": "Ashley Poston",
+            "first": "Ashley",
+            "last": "Poston",
+            "company": {
+                "key": "R_H",
+                "value": null
+            },
+            "clientSourceId": 0,
+            "seoFriendlyUrl": "/authors/2142582/ashley-poston",
             "contribRoleCode": null,
             "contribRoleDesc": null,
             "primaryFlag": null,
@@ -119,12 +135,12 @@ Response - shows all the authors with last name initial Z going on tour.
             "parameters": null
         }, {
             "rel": "https://api.penguinrandomhouse.com/title/views/featured/definition",
-            "href": "https://api.penguinrandomhouse.com/title/client/Public/domains/PRH.US/authors/views/featured?api_key=vcmwrmvv24hdkjssnshj4vjp&onTour=true&authorLastInitial=z",
+            "href": "https://api.penguinrandomhouse.com/title/client/Public/domains/PRH.US/authors/views/featured?api_key=vcmwrmvv24hdkjssnshj4vjp&propertyName=Star+Wars+%28R%29&onTour=true",
             "method": "GET",
             "parameters": null
         }, {
             "rel": "https://api.penguinrandomhouse.com/title/views/list-display/definition",
-            "href": "https://api.penguinrandomhouse.com/title/client/Public/domains/PRH.US/authors/views/list-display?api_key=vcmwrmvv24hdkjssnshj4vjp&onTour=true&authorLastInitial=z",
+            "href": "https://api.penguinrandomhouse.com/title/client/Public/domains/PRH.US/authors/views/list-display?api_key=vcmwrmvv24hdkjssnshj4vjp&propertyName=Star+Wars+%28R%29&onTour=true",
             "method": "GET",
             "parameters": null
         }]
@@ -132,8 +148,8 @@ Response - shows all the authors with last name initial Z going on tour.
     "error": null,
     "params": {
         "onTour": true,
-        "authorLastInitial": "z",
         "suppressLinks": true,
+        "propertyName": "Star Wars (R)",
         "clientGroup": "Public",
         "domain": "PRH.US"
     },
