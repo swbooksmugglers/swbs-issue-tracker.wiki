@@ -5,7 +5,6 @@ suppressLinks=true
 ```
 
 Reference Params:
-
 ```
 "division": {
    "code": "5K",
@@ -37,6 +36,11 @@ Reference Params:
  },
 ```
 
+Author 2019853 (Wendig)
+
+| Name           | Id        |
+|----------------|-----------|
+| Chuck Wendig   | 2019853   |
 
 Search Authors by authorLastInitial
 ```
