@@ -25,5 +25,23 @@ https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/titles?impr
 
 Search Series by seriesCode
 ```
+// request
 https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/series?seriesCode=NSW&api_key=<api-key>
+
+// response
+"series": [
+    {
+        "seriesCode": "NSW",
+        "seriesName": "Star Wars",
+        "description": null,
+        "seriesCount": 6,
+        "seriesDate": "2026-06-02",
+        "isNumbered": true,
+        "isKids": false,
+        "seoFriendlyUrl": "/series/NSW/star-wars",
+        "_embeds": null,
+        "_links": [...]
+    }
+]
 ```
+
