@@ -138,7 +138,7 @@ Response - shows all the authors with last name initial Z going on tour.
 
 Search for Events by author Id
 ```
-// test authorId = 2136249
+// test authorId = 2136249 (Zirin from the example above)
 https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/events?suppressLinks=true&authorId=2136249&api_key=<api-key>
 ```
 
