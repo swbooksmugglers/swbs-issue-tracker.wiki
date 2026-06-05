@@ -4,7 +4,22 @@ Reference Params:
 "imprint": {
     "code": "317",
     "description": "Random House/Star Wars"
-}
+},
+```
+
+```
+"division": {
+   "code": "14",
+   "description": "Random House Worlds"
+ },
+ "imprint": {
+   "code": "142",
+   "description": "Random House Worlds"
+ },
+ "publisher": {
+   "code": "1414",
+   "description": "Random House Worlds"
+ },
 ```
 
 
