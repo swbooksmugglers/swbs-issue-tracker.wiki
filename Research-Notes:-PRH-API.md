@@ -80,6 +80,88 @@ https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/series?seri
 ]
 ```
 
+Get Property by imprintCode
+```
+https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/properties?suppressLinks=true&imprintCode=317&api_key=<api-key>
+```
+
+```
+{
+  "status": "ok",
+  "recordCount": 9,
+  "startTimestamp": "2026-06-05T03:45:13Z",
+  "endTimestamp": "2026-06-05T03:45:13Z",
+  "timeTaken": 12,
+  "data": {
+    "properties": [
+      {
+        "propertyName": "Star Wars (R)",
+        "_embeds": null,
+        "_links": []
+      },
+      {
+        "propertyName": "Star Wars: Acoylte",
+        "_embeds": null,
+        "_links": []
+      },
+      {
+        "propertyName": "Star Wars: Book of Boba Fett",
+        "_embeds": null,
+        "_links": []
+      },
+      {
+        "propertyName": "Star Wars: Clone Wars",
+        "_embeds": null,
+        "_links": []
+      },
+      {
+        "propertyName": "Star Wars: Galaxy's Edge",
+        "_embeds": null,
+        "_links": []
+      },
+      {
+        "propertyName": "Star Wars: High Republic",
+        "_embeds": null,
+        "_links": []
+      },
+      {
+        "propertyName": "Star Wars: Mandalorian",
+        "_embeds": null,
+        "_links": []
+      },
+      {
+        "propertyName": "Star Wars: Rebels",
+        "_embeds": null,
+        "_links": []
+      },
+      {
+        "propertyName": "Star Wars: Young Jedi Advent",
+        "_embeds": null,
+        "_links": []
+      }
+    ],
+    "_embeds": null,
+    "_links": [
+      {
+        "rel": "https://api.penguinrandomhouse.com/title/domains/definition",
+        "href": "https://api.penguinrandomhouse.com/title",
+        "method": "GET",
+        "parameters": null
+      }
+    ]
+  },
+  "error": null,
+  "params": {
+    "imprintCode": "317",
+    "suppressLinks": true,
+    "clientGroup": "Public",
+    "domain": "PRH.US"
+  },
+  "requestedMethod": "listProperties"
+}
+```
+
+
 Search for Authors using onTour = true and propertyName = Star Wars (R)
 ```
 https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/authors?suppressLinks=true&propertyName=Star+Wars+%28R%29&onTour=true&api_key=<api-key>
@@ -389,86 +471,5 @@ Results - returns all the events for the author
     "domain": "PRH.US"
   },
   "requestedMethod": "listEvents"
-}
-```
-
-Get Property by imprintCode
-```
-https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/properties?suppressLinks=true&imprintCode=317&api_key=<api-key>
-```
-
-```
-{
-  "status": "ok",
-  "recordCount": 9,
-  "startTimestamp": "2026-06-05T03:45:13Z",
-  "endTimestamp": "2026-06-05T03:45:13Z",
-  "timeTaken": 12,
-  "data": {
-    "properties": [
-      {
-        "propertyName": "Star Wars (R)",
-        "_embeds": null,
-        "_links": []
-      },
-      {
-        "propertyName": "Star Wars: Acoylte",
-        "_embeds": null,
-        "_links": []
-      },
-      {
-        "propertyName": "Star Wars: Book of Boba Fett",
-        "_embeds": null,
-        "_links": []
-      },
-      {
-        "propertyName": "Star Wars: Clone Wars",
-        "_embeds": null,
-        "_links": []
-      },
-      {
-        "propertyName": "Star Wars: Galaxy's Edge",
-        "_embeds": null,
-        "_links": []
-      },
-      {
-        "propertyName": "Star Wars: High Republic",
-        "_embeds": null,
-        "_links": []
-      },
-      {
-        "propertyName": "Star Wars: Mandalorian",
-        "_embeds": null,
-        "_links": []
-      },
-      {
-        "propertyName": "Star Wars: Rebels",
-        "_embeds": null,
-        "_links": []
-      },
-      {
-        "propertyName": "Star Wars: Young Jedi Advent",
-        "_embeds": null,
-        "_links": []
-      }
-    ],
-    "_embeds": null,
-    "_links": [
-      {
-        "rel": "https://api.penguinrandomhouse.com/title/domains/definition",
-        "href": "https://api.penguinrandomhouse.com/title",
-        "method": "GET",
-        "parameters": null
-      }
-    ]
-  },
-  "error": null,
-  "params": {
-    "imprintCode": "317",
-    "suppressLinks": true,
-    "clientGroup": "Public",
-    "domain": "PRH.US"
-  },
-  "requestedMethod": "listProperties"
 }
 ```
