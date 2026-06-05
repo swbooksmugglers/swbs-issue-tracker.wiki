@@ -240,10 +240,13 @@ Response
 ```
 
 
-Search for Events by author Id
-```
+Search for Events by author Id (2 different APIs that return same results)
 // test authorId = 258110
+```
 https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/events?suppressLinks=true&authorId=258110&api_key=<api-key>
+
+
+https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/authors/258110/events?suppressLinks=true&api_key=<api-key>
 ```
 
 Results - returns all the events for the author
