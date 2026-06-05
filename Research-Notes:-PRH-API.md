@@ -23,6 +23,11 @@ Search Titles by imprintCode
 https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/titles?imprintCode=317&api_key=<api-key>
 ```
 
+Search Coming Soon Titles by imprintCode
+```
+https://api.penguinrandomhouse.com/resources/v2/title//domains/PRH.US/titles?showComingSoon=true&imprintCode=317&&api_key=<api-key>
+```
+
 Search Series by seriesCode
 ```
 // request
