@@ -1,6 +1,7 @@
 Reference Params:
 
 ```
+// Random House / Star Wars imprint
 "imprint": {
     "code": "317",
     "description": "Random House/Star Wars"
@@ -8,6 +9,7 @@ Reference Params:
 ```
 
 ```
+// Random House Worlds
 "division": {
    "code": "14",
    "description": "Random House Worlds"
