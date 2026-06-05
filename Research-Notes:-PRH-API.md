@@ -1,10 +1,17 @@
 Reference Params:
 
 ```
-// Random House / Star Wars imprint
+"division": {
+   "code": "5K",
+   "description": "Disney - RHCB"
+},
 "imprint": {
-    "code": "317",
-    "description": "Random House/Star Wars"
+   "code": "317",
+   "description": "Random House/Star Wars"
+},
+"publisher": {
+   "code": "5K5K",
+   "description": "Disney - RHCB"
 },
 ```
 
