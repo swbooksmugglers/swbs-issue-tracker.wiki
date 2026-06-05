@@ -36,6 +36,12 @@ Reference Params:
  },
 ```
 
+docType
+* author
+* series
+* work
+
+
 PRH Author Mapping
 
 | Name           | Id        |
@@ -487,4 +493,14 @@ Results - returns all the events for the author
 Search events by propertyName = Star Wars (R)
 ```
 https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/events?suppressLinks=true&propertyName=Star+Wars+%28R%29&api_key=<api-key>
+```
+
+Search for "thrawn" by docType = work
+```
+https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/search?q=thrawn&docType=work&api_key=<api-key>
+```
+
+Search for "roux" by docType = author (recommended way to get author Id by author name)
+```
+https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/search/views/search-display?q=Roux&docType=author&api_key=<api-key>
 ```
