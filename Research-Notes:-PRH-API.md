@@ -36,7 +36,7 @@ Reference Params:
  },
 ```
 
-Author 2019853 (Wendig)
+PRH Author Mapping
 
 | Name           | Id        |
 |----------------|-----------|
