@@ -1,3 +1,9 @@
+Useful querystring params:
+```
+// don't populate links[]
+suppressLinks=true
+```
+
 Reference Params:
 
 ```
