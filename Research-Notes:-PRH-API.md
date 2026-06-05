@@ -473,3 +473,8 @@ Results - returns all the events for the author
   "requestedMethod": "listEvents"
 }
 ```
+
+Search events by propertyName = Star Wars (R)
+```
+https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/events?suppressLinks=true&propertyName=Star+Wars+%28R%29&api_key=<api-key>
+```
