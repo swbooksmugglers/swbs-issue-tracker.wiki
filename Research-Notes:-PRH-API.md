@@ -40,7 +40,10 @@ PRH Author Mapping
 
 | Name           | Id        |
 |----------------|-----------|
+| Ashley Poston  | 2142582   |
 | Chuck Wendig   | 2019853   |
+| Kiersten White | 258110    |
+
 
 Search Authors by authorLastInitial
 ```
