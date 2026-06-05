@@ -504,3 +504,14 @@ Search for "roux" by docType = author (recommended way to get author Id by autho
 ```
 https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/search/views/search-display?q=Roux&docType=author&api_key=<api-key>
 ```
+
+Search for upcoming titles (within 90 days) by seriesCode = NSW
+```
+https://api.penguinrandomhouse.com/resources/v2/title//domains/PRH.US/titles?showComingSoon=true&seriesCode=NSW&suppressLinks=true&api_key=<api-key>
+```
+
+
+Search for upcoming titles (within 90 days) by propertyName = Star Wars (R)
+```
+https://api.penguinrandomhouse.com/resources/v2/title//domains/PRH.US/titles?showComingSoon=true&propertyName=Star%20Wars%20(R)&suppressLinks=true&api_key=<api-key>
+```
