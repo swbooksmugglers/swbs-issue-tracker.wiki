@@ -55,13 +55,13 @@ PRH Author Mapping
 The best way to turn a name into a key would be to use the /search endpoint like this:
 
 ```
-https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/search?api_key=vcmwrmvv24hdkjssnshj4vjp&q=Roux&docType=author
+https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/search?api_key=<api-key>&q=Roux&docType=author
 ```
 
 If we know that we only want to get 'author' documents back, we can specify that with docType=author. There are also some alternative representations such as the search display view:
 
 ```
-https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/search/views/search-display?api_key=vcmwrmvv24hdkjssnshj4vjp&q=Roux&docType=author
+https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/search/views/search-display?api_key=<api-key>&q=Roux&docType=author
 ```
 
 
