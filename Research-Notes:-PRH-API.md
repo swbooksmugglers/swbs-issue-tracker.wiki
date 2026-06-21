@@ -51,7 +51,7 @@ PRH Author Mapping
 | Kiersten White | 258110    |
 
 
-
+## Getting author id from author name
 The best way to turn a name into a key would be to use the /search endpoint like this:
 
 ```
@@ -64,7 +64,7 @@ If we know that we only want to get 'author' documents back, we can specify that
 https://api.penguinrandomhouse.com/resources/v2/title/domains/PRH.US/search/views/search-display?api_key=<api-key>&q=Roux&docType=author
 ```
 
-
+## API Examples
 
 Search Authors by authorLastInitial
 ```
